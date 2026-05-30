@@ -2108,29 +2108,10 @@ function showToast(message,type="success"){
 
 }
 
-/* =========================
-   LOADER
-========================= */
 
-function showLoader(){
 
-  const loader = $("loader");
 
-  if(loader){
-    loader.classList.remove("hide");
-  }
 
-}
-
-function hideLoader(){
-
-  const loader = $("loader");
-
-  if(loader){
-    loader.classList.add("hide");
-  }
-
-}
 /* =========================
    ADMIN LOGIN CONTROL (UPGRADED)
 ========================= */
